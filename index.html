@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>麦焕晖 · 行业知识框架导航</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: rgba(30, 41, 59, 0.7);
+      --border: rgba(148, 163, 184, 0.2);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --radius: 18px;
+      --shadow: 0 12px 30px rgba(2, 6, 23, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 15%, rgba(56, 189, 248, 0.12), transparent 40%),
+        radial-gradient(circle at 80% 85%, rgba(56, 189, 248, 0.08), transparent 38%),
+        var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px 32px;
+    }
+
+    .glass {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow);
+    }
+
+    h1 {
+      margin: 0 0 36px;
+      font-size: 26px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      width: 100%;
+      max-width: 880px;
+    }
+
+    .card-link {
+      flex: 1 1 320px;
+      max-width: 420px;
+      text-decoration: none;
+      color: inherit;
+      padding: 28px 24px;
+      transition: transform 0.18s, border-color 0.18s;
+    }
+
+    .card-link:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .card-link .icon {
+      font-size: 40px;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .card-link h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      color: #f1f5f9;
+    }
+
+    .card-link .desc {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 48px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 22px; margin-bottom: 28px; }
+      .cards { flex-direction: column; align-items: stretch; }
+      .card-link {
+        flex: 1 1 100%;
+        max-width: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>麦焕晖 · 行业知识框架导航</h1>
+
+  <nav class="cards" aria-label="行业知识框架入口">
+    <a class="card-link glass" href="ott-knowledge-framework.html">
+      <span class="icon" aria-hidden="true">📺</span>
+      <h2>OTT视频行业</h2>
+      <p class="desc">用户画像 · 播放分析 · 营收广告</p>
+    </a>
+
+    <a class="card-link glass" href="telecom-knowledge-framework.html">
+      <span class="icon" aria-hidden="true">📡</span>
+      <h2>通信设备监测</h2>
+      <p class="desc">告警检测 · 处理流程 · 自动化运维</p>
+    </a>
+  </nav>
+
+  <footer>更多行业知识框架请在GitHub查看</footer>
+</body>
+</html>
